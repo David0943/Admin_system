@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Export HTML du projet de synthèse Linux Tingis Transport, lot B."><title>Projet de synthèse Linux [ LOT -B ]</title><style>
+:root{color-scheme:light;--ink:#172235;--muted:#56657b;--paper:#f4f7fb;--card:#fff;--line:#dbe3ee;--blue:#2457a6;--navy:#142746;--accent:#e6eefb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:#1857a6;text-underline-offset:3px}a:hover{color:#0b3471}.skip-link{position:absolute;left:-999px;top:auto}.skip-link:focus{left:1rem;top:1rem;background:white;padding:.7rem;z-index:99}
+.site-header{background:linear-gradient(125deg,#142746,#2457a6);color:white;padding:1.2rem max(1rem,calc((100vw - 1120px)/2)) 1.25rem}
+.brand{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:#c7d9f5;font-weight:700}.site-header h1{font-size:clamp(1.45rem,3vw,2.2rem);line-height:1.2;margin:.4rem 0 0;color:white}
+.nav{display:flex;gap:.55rem;max-width:1120px;margin:.85rem auto 0;padding:.55rem 1rem;overflow-x:auto;white-space:nowrap}.nav-wrap{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #1722350d}.nav a{display:inline-block;padding:.38rem .75rem;border-radius:999px;text-decoration:none;color:var(--navy);font-size:.93rem}.nav a[aria-current="page"]{background:var(--accent);color:#153d79;font-weight:700}
+main{max-width:1120px;margin:2rem auto 4rem;padding:0 1.2rem}.content{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(1rem,3.6vw,3rem);box-shadow:0 12px 36px #192d4b0a;overflow-wrap:anywhere}
+.content h1,.content h2,.content h3,.content h4{line-height:1.28;color:#132642;margin-top:1.8em}.content h1:first-child,.content h2:first-child,.content h3:first-child{margin-top:.3em}.content h1{font-size:2rem}.content h2{font-size:1.55rem;border-bottom:1px solid var(--line);padding-bottom:.35rem}.content h3{font-size:1.22rem}.content p{margin:.85em 0}.content li{margin:.25em 0}.content ul,.content ol{padding-left:1.5rem}.content blockquote{border-left:4px solid #8aa9d6;margin:1rem 0;padding:.25rem 1rem;color:#41516a;background:#f6f9fe}
+.content table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.94rem;display:block;overflow-x:auto}.content th,.content td{border:1px solid var(--line);padding:.58rem .72rem;text-align:left;vertical-align:top}.content th{background:#edf3fb;color:#1a355c}.content tr:nth-child(even) td{background:#fafbfd}
+pre{background:#101a2b;color:#edf4ff;border:1px solid #26364f;border-radius:9px;padding:1rem;overflow:auto;line-height:1.55;font-size:.88rem;white-space:pre}.content code{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.91em;background:#eef2f8;color:#263d5e;padding:.12em .3em;border-radius:4px}.content pre code{background:transparent;color:inherit;padding:0;font-size:inherit}
+.page-image{margin:1.35rem 0;text-align:center}.page-image img{max-width:100%;height:auto;border-radius:8px;border:1px solid #d6dee9;box-shadow:0 4px 14px #10233a14}.spacer{height:.3rem;margin:.4rem 0!important}
+.callout{display:flex;gap:.8rem;padding:1rem 1.15rem;margin:1.2rem 0;border-radius:10px;border:1px solid #c7d7ed;background:#eff5ff}.callout-icon{font-size:1.25rem;line-height:1.5}.callout-body{min-width:0}.callout-body>:first-child{margin-top:0}.callout-body>:last-child{margin-bottom:0}.callout-blue{background:#eff5ff;border-color:#c9d9f0}.callout-yellow{background:#fff8e7;border-color:#f0d797}.callout-orange{background:#fff1e8;border-color:#eac6a8}.callout-green{background:#eff8f1;border-color:#c8e2ce}.callout-red{background:#fff0f0;border-color:#eccaca}.callout-purple{background:#f6f0ff;border-color:#d9c9f0}.callout-gray,.callout-brown{background:#f4f4f2;border-color:#dddcd5}
+.columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.2rem;align-items:start;margin:1rem 0}.column{min-width:0}.column>*:first-child{margin-top:0}.toggle{border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem;margin:1rem 0;background:#fbfcfe}.toggle summary{font-weight:700;cursor:pointer;color:#1a355c}.toggle-body{padding:.25rem .2rem}.next-lot-link{border-top:1px solid var(--line);padding-top:1rem;margin-top:2rem!important;font-weight:700}.next-lot-link a{display:inline-block;background:#edf3fb;padding:.5rem .8rem;border-radius:7px;text-decoration:none}
+.footer{max-width:1120px;margin:1rem auto 3rem;padding:0 1.2rem;color:var(--muted);font-size:.88rem;text-align:center}
+@media(max-width:650px){.nav{padding:.45rem .7rem}.content{border-radius:8px}.content table{font-size:.85rem}.content th,.content td{padding:.45rem}.site-header{padding:1rem}}
+@media print{body{background:white;font-size:11pt}.site-header{background:white;color:#111;padding:.5rem 0}.site-header h1{color:#111}.brand{color:#333}.nav-wrap,.skip-link,.next-lot-link{display:none}main{max-width:none;padding:0;margin:.6rem 0}.content{box-shadow:none;border:0;padding:0}.page-image img{max-height:90vh;object-fit:contain}pre{white-space:pre-wrap;overflow-wrap:anywhere}}
+</style></head>
+<body><a class="skip-link" href="#contenu">Aller au contenu</a><header class="site-header"><div class="brand">Projet de synthèse Linux · Tingis Transport</div><h1>Projet de synthèse Linux [ LOT -B ]</h1></header><div class="nav-wrap"><nav class="nav" aria-label="Navigation entre les lots"><a href="lot-a.html" >Lot A</a><a href="lot-b.html" aria-current="page">Lot B</a><a href="lot-c.html" >Lot C</a><a href="lot-d.html" >Lot D</a><a href="lot-e.html" >Lot E</a></nav></div><main id="contenu"><article class="content"><p class="spacer" aria-hidden="true"></p>
+<h2>Lot B : SÉCURITÉ ET AUTOMATISATION</h2>
+<h2>
+<br />Étape 6. Sécuriser l’accès : AAA, PAM, NSS et SSH 
+</h2>
+<p class="spacer" aria-hidden="true"></p>
+<aside class="callout callout-blue"><span class="callout-icon" aria-hidden="true">📌</span><div class="callout-body"><p><b>Demande de l’agence (TT-06) :</b> les mots de passe doivent être complexes, la connexion SSH directe en root doit être interdite, et les échecs de connexion doivent être journalisés. Le serveur doit ainsi résister au devinage de mots de passe et laisser une trace de chaque tentative.</p>
+</div></aside>
+<h3><b>Question 6.1 (guidée)</b></h3>
+<p>
+ Imposez une politique de mots de passe (10 caractères minimum, 3 classes de<br />caractères) et vérifiez-la.
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<p><b>Explication :</b> TT-06 exige des mots de passe complexes. Sous Linux, ce contrôle est assuré par PAM : le module <code>pam_pwquality</code> est appelé à chaque changement de mot de passe (<code>passwd</code>) et refuse ceux qui sont trop faibles. Ici, <code>minlen = 10</code> impose 10 caractères minimum et <code>minclass = 3</code> impose au moins 3 classes parmi les majuscules, minuscules, chiffres et symboles. <code>pwscore</code> permet de tester la qualité d’un mot de passe sans changer celui d’un compte.</p>
+<h3>Mise en place</h3>
+<pre><code class="language-bash">sudo apt update
+sudo apt install -y libpam-pwquality libpwquality-tools
+sudo nano /etc/security/pwquality.conf
+</code></pre>
+<p>Dans <code>/etc/security/pwquality.conf</code>, ajouter ou décommenter :</p>
+<pre><code class="language-txt">minlen = 10
+minclass = 3
+</code></pre>
+<h3>Vérification de PAM et des mots de passe</h3>
+<p>Vérifier que le module est appelé dans la configuration PAM :</p>
+<pre><code class="language-bash">grep -n 'pam_pwquality.so' /etc/pam.d/common-password
+</code></pre>
+<p>Si aucune ligne n’apparaît, ajouter <code>password requisite pam_pwquality.so retry=3</code> avant la ligne <code>pam_unix.so</code> dans <code>/etc/pam.d/common-password</code>.</p>
+<p>Tester la qualité :</p>
+<pre><code class="language-bash">printf '%s\n' 'court1' | pwscore
+printf '%s\n' 'Tingis-2026!' | pwscore
+</code></pre>
+<p>Le mot de passe court doit être refusé ou obtenir un score insuffisant. <code>Tingis-2026!</code> contient au moins trois classes (majuscules, minuscules, chiffres et symbole).</p>
+<p>Pour vérifier le refus par PAM, utilisons un compte de laboratoire (par exemple <code>salma</code>) et essayons <code>abc12</code> lors du changement de mot de passe.</p>
+<pre><code class="language-bash">su - salma -c passwd # essayez abc12 : refusé
+</code></pre>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-001.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p><b><code>motdepasselong</code></b> , aussi échoue car on qu’une seule classe de caractère (miniscule)</p>
+<p class="spacer" aria-hidden="true"></p>
+<h3>Question 6.2 (guidée, avancée)</h3>
+<p>
+ Verrouillez un compte pendant 2 minutes après 3 échecs avec<br />pam\_faillock. <code>Gardez une console root ouverte pendant toute la manipulation.</code>
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<p><b>1. Sauvegarde</b></p>
+<pre><code class="language-bash">sudo cp /etc/pam.d/common-auth /root/common-auth.bak
+</code></pre>
+<p>Copions le fichier PAM d’origine dans <code>/root </code> pour que si  nous le cassons, nous le restaurons avec <code>cp /root/common-auth.bak /etc/pam.d/common-auth</code>. Cette sauvegarde est là pour que notre session root de secours puisse annuler les modifications.</p>
+<p><b>2. Paramètres de verrouillage</b></p>
+<pre><code class="language-bash">sudo nano /etc/security/faillock.conf
+</code></pre>
+<p>Ajouter ou décommenter :</p>
+<ul>
+<li><code>deny = 3</code> : le compte est verrouillé après <b>3 échecs</b> de mot de passe.</li>
+<li><code>unlock_time = 120</code> : le verrou dure <b>120 secondes</b> (2 minutes), puis se lève tout seul.</li>
+</ul>
+<p><b>3. Branchement dans l’authentification</b></p>
+<pre><code class="language-bash">sudo nano /etc/pam.d/common-auth
+</code></pre>
+<p>Les lignes forment un sandwich autour de <code>pam_unix</code>, qui est la vérification du mot de passe :</p>
+<figure class="page-image"><img src="images/asset-002.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<table>
+<thead>
+<tr>
+<th>Ligne</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>auth requisite pam_faillock.so preauth</code></td>
+<td><b>Avant</b> la vérification : si le compte est déjà verrouillé, refuse tout de suite, sans même tester le mot de passe</td>
+</tr>
+<tr>
+<td><code>auth [success=1 default=ignore] pam_unix.so nullok</code></td>
+<td>Vérifie le mot de passe. Cette ligne <b>existe déjà</b> : ne pas dupliquer . Si le mot de passe est bon, elle saute 1 ligne (l’<code>authfail</code>)</td>
+</tr>
+<tr>
+<td><code>auth [default=die] pam_faillock.so authfail</code></td>
+<td>Mot de passe faux : enregistre l’<b>échec</b> et refuse</td>
+</tr>
+<tr>
+<td><code>auth sufficient pam_faillock.so authsucc</code></td>
+<td>Mot de passe bon : <b>remet le compteur d’échecs à zéro</b></td>
+</tr>
+</tbody>
+</table>
+<p><b>4. Prise en compte du verrou</b></p>
+<p>bash</p>
+<pre><code class="language-bash">sudo nano /etc/pam.d/common-account
+</code></pre>
+<p>Ajouter à la fin <code>account required pam_faillock.so</code>. Cette ligne fait appliquer le verrou au moment de valider le compte. Sans elle, le compteur compte les échecs mais la connexion n’est pas bloquée.</p>
+<p>Attention : la commande <code>pam-auth-update</code> réécrit common-auth ;<br />refaire la modification après chaque mise à jour de PAM. En cas de blocage, restaurer /root/common-auth.bak depuis la console root.</p>
+<p>Depuis poste1, tentez trois connexions ssh<br /><a href="mailto:salma@192.168.20.10">salma@192.168.20.10</a> avec un mauvais mot de passe, puis le bon. Que se passe-t-il ? Consultez sudo faillock<br />--user salma, puis débloquez avec sudo faillock --user salma --reset.</p>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-003.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<figure class="page-image"><img src="images/asset-004.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<figure class="page-image"><img src="images/asset-005.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p><b>Notre configuration fonctionne.</b> Nos captures le montrent, mais notre test a dépassé les 2 minutes.</p>
+<p><b>Chronologie</b></p>
+<table>
+<thead>
+<tr>
+<th>Heure (UTC)</th>
+<th>Événement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12:57:27, 12:57:36, 12:57:42</td>
+<td>Les 3 échecs sont enregistrés par <code>faillock</code> (le <code>00:57</code> de l’affichage est la même heure en format 12 h)</td>
+</tr>
+<tr>
+<td>12:57:42 + 120 s = <b>12:59:42</b></td>
+<td>Fin du verrou (<code>unlock_time = 120</code>)</td>
+</tr>
+<tr>
+<td><b>12:59:57</b></td>
+<td>notre connexion avec le bon mot de passe, indiquée dans « System information as of … 12:59:57 »</td>
+</tr>
+</tbody>
+</table>
+<p>Notre bonne connexion est arrivée <b>15 secondes après la fin du verrou</b>, donc elle a été acceptée normalement. Les 3 lignes <code>V</code> dans <code>faillock</code> prouvent que <code>deny = 3</code> est pris en compte, et le compteur n’est remis à zéro qu’après cette connexion réussie (<code>authsucc</code>).</p>
+<p>Dans la 1re capture, le message <code>Permission denied (publickey,password)</code> après 3 essais est un comportement normal de ssh, qui n’accepte que 3 saisies par connexion. Il ne vient pas du verrou.</p>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-006.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<figure class="page-image"><img src="images/asset-007.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<figure class="page-image"><img src="images/asset-008.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p><b>Cette fois-ci nous avons enchaîné 3 connexions fausses suivis de 3 connexions vraies ,</b><b><code> mais les 3 connexions vrai ont quand-même échouée</code></b><b>  preuve que le verrou a fonctionné </b></p>
+<p class="spacer" aria-hidden="true"></p>
+<h3>Question 6.3 (guidée)</h3>
+<p>
+ Durcissez le serveur SSH dans un fichier séparé.
+</p>
+<p><b>1. Créer le fichier de configuration SSH</b></p>
+<pre><code class="language-bash">sudo nano /etc/ssh/sshd_config.d/10-tingis.conf
+</code></pre>
+<p>Ouvrir (ou créer) un fichier de réglages personnalisé pour le serveur SSH. Les fichiers de <code>sshd_config.d/</code> sont lus automatiquement, donc il n’est pas nécessaire de modifier le fichier principal. Y écrire :</p>
+<ul>
+<li><code>PermitRootLogin no</code> : interdire la connexion SSH directe en <code>root</code>.</li>
+<li><code>MaxAuthTries 3</code> : limiter à 3 essais de mot de passe par connexion.</li>
+<li><code>LoginGraceTime 30</code> : laisser 30 secondes pour s’authentifier avant de fermer la connexion.</li>
+</ul>
+<p><b>2. Tester puis redémarrer</b></p>
+<pre><code class="language-bash">sudo sshd -t &amp;&amp; sudo systemctl restart ssh
+</code></pre>
+<ul>
+<li><code>sshd -t</code> : vérifier la syntaxe de la configuration, sans rien appliquer.</li>
+<li><code>&amp;&amp;</code> : n’exécuter la suite que si le test a réussi.</li>
+<li><code>systemctl restart ssh</code> : redémarrer le service pour appliquer les nouveaux réglages.</li>
+</ul>
+<p><b>3. Vérifier les valeurs actives</b></p>
+<pre><code class="language-bash">sudo sshd -T | grep -E &quot;permitrootlogin|maxauthtries&quot;
+</code></pre>
+<ul>
+<li><code>sshd -T</code> : afficher la configuration réellement appliquée.</li>
+<li><code>grep -E</code> : filtrer les deux lignes utiles.</li>
+</ul>
+<figure class="page-image"><img src="images/asset-009.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p class="spacer" aria-hidden="true"></p>
+<p>Question 6.4</p>
+<p>
+ Traçabilité : retrouvez les échecs de connexion et le refus de root dans <b><code>sudo journalctl -u
+ssh -n 30</code></b> (ou /var/log/auth.log). Utilisez aussi last et sudo lastb. Classez ensuite chaque mécanisme de cette étape dans le triplet AAA.
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-010.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p><b>Classement AAA</b></p>
+<table header-row="true">
+<tr>
+<td>
+Mécanisme 
+</td>
+<td>
+Triplet AAA
+</td>
+<td>
+Pourquoi
+</td>
+</tr>
+<tr>
+<td>
+<code>pam_pwquality</code> (complexité du mot de passe)
+</td>
+<td>
+<b>Authentification</b>
+</td>
+<td>
+renforce la preuve d’identité
+</td>
+</tr>
+<tr>
+<td>
+<code>pam_faillock</code> (verrou après 3 échecs)
+</td>
+<td>
+<b>Authentification</b>
+</td>
+<td>
+protège contre le devinage de mot de passe
+</td>
+</tr>
+<tr>
+<td>
+<code>PermitRootLogin no</code>, <code>MaxAuthTries</code>, <code>LoginGraceTime</code>
+</td>
+<td>
+<b>Authentification</b>
+</td>
+<td>
+contrôle la façon de se connecter en SSH
+</td>
+</tr>
+<tr>
+<td>
+<code>sudo</code>, droits, ACL (étapes précédentes)
+</td>
+<td>
+<b>Autorisation</b>
+</td>
+<td>
+décide ce que l’utilisateur a le droit de faire
+</td>
+</tr>
+<tr>
+<td>
+<code>journalctl</code>, <code>/var/log/auth.log</code>, <code>last</code>, <code>lastb</code>
+</td>
+<td>
+<b>Accounting</b> (traçabilité)
+</td>
+<td>
+enregistre qui a fait quoi, quand et d’où
+</td>
+</tr>
+</table>
+<p class="spacer" aria-hidden="true"></p>
+<h3>Question 6.5</h3>
+<p>
+ NSS : quelles sources la commande <b><code>getent passwd salma</code></b> interroge-t-elle (ligne passwd:<br />de /etc/nsswitch.conf) ? Pourquoi les applications n’ont-elles pas besoin de savoir si un compte vient d’un fichier ou d’un annuaire LDAP ?
+</p>
+<p>La commande intérroge files( /etc/shadow  , puis /etc/passwd) , puis systemd</p>
+<p>
+ Les applications utilisent des fonctions de la bibliothèque C (<code>getpwnam</code>...) et ne connaissent pas la source ; NSS, configuré dans <code>nsswitch.conf</code>, interroge les sources dans l’ordre (fichiers, puis LDAP) et renvoie un résultat au même format, donc on change de source sans toucher aux applications.<br /><br />
+</p>
+<p>Point de contrôle — étape 6</p>
+<table>
+<thead>
+<tr>
+<th>Vérification</th>
+<th>Commande</th>
+<th>Résultat attendu</th>
+<th>OK ?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Mot de passe faible refusé</b></td>
+<td><code>echo &quot;court1&quot; | pwscore</code></td>
+<td>« shorter than 10 characters »</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Verrouillage (avancé)</b></td>
+<td><code>sudo faillock --user salma</code></td>
+<td>3 échecs listés ; connexion refusée</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Root interdit en SSH</b></td>
+<td><code>sudo sshd -T | grep permitrootlogin</code></td>
+<td><code>permitrootlogin no</code></td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Traçabilité</b></td>
+<td><code>sudo journalctl -u ssh -n 30</code></td>
+<td>échecs et refus horodatés</td>
+<td>OK</td>
+</tr>
+</tbody>
+</table>
+<p class="spacer" aria-hidden="true"></p>
+<p class="spacer" aria-hidden="true"></p>
+<h1>Étape 7. Scripts d’administration</h1>
+<p class="spacer" aria-hidden="true"></p>
+<aside class="callout callout-blue"><span class="callout-icon" aria-hidden="true">📌</span><div class="callout-body"><p><b>Demande de l’agence (TT-07) :</b> les comptes des employés doivent être créés automatiquement à partir d’un fichier CSV, sans les saisir un par un. Les données doivent aussi être sauvegardées par un script qui horodate chaque archive et supprime les plus anciennes.</p>
+</div></aside>
+<h3>Question 7.1 (guidée)</h3>
+<p>
+ Créez la liste des employés et le script de création de comptes, puis exécutez-le<br />deux fois de suite.
+</p>
+<p><br />Le but est de créer les 8 comptes automatiquement à partir d’un fichier CSV. <code>salma</code> et <code>elamrani</code> existent déjà : le script doit donc les <b>ignorer</b> (c’est le test de la 2e exécution).<br /><br /></p>
+<p><b>1. Le fichier CSV</b></p>
+<p>bash</p>
+<pre><code class="language-bash">mkdir -p ~/projet_tingis &amp;&amp; nano ~/projet_tingis/agents.csv
+</code></pre>
+<p>Contenu (une ligne par employé, séparateur <code>;</code>) :</p>
+<pre><code class="language-txt"># login;nom complet;service
+salma;Salma Idrissi;compta
+omar;Omar Tazi;compta
+hamid;Hamid Ouazzani;exploitation
+rachid;Rachid Bennani;exploitation
+elamrani;Leila El Amrani;direction
+karim;Karim Fassi;informatique
+nadia;Nadia Chraibi;informatique
+yassine;Yassine Alami;informatique
+</code></pre>
+<p class="spacer" aria-hidden="true"></p>
+<p><b>2. Le script</b></p>
+<pre><code class="language-bash">sudo nano /usr/local/sbin/creer_comptes.sh
+</code></pre>
+<p class="spacer" aria-hidden="true"></p>
+<pre><code class="language-bash">#!/bin/bash
+# creer_comptes.sh - crée les comptes de l'agence à partir d'un fichier CSV
+# Usage : sudo creer_comptes.sh agents.csv
+
+umask 077                                   # fichiers créés lisibles par root seul
+
+JOURNAL=/var/log/creer_comptes.log
+FICHIER=${1:?Usage : $0 fichier.csv} # est ce que $1 existe , sinon usage : ......
+
+[ -r &quot;$FICHIER&quot; ] || { echo &quot;Fichier $FICHIER illisible&quot; &gt;&amp;2; exit 2; } # est ce que le chemin existe
+[ &quot;$(id -u)&quot; -eq 0 ] || { echo &quot;À lancer avec sudo&quot; &gt;&amp;2; exit 3; }
+
+crees=0; ignores=0
+
+while IFS=';' read -r login nom groupe; do
+    [[ -z &quot;$login&quot; || &quot;$login&quot; == \#* ]] &amp;&amp; continue    # lignes vides et commentaires
+
+    if id &quot;$login&quot; &gt;/dev/null 2&gt;&amp;1; then
+        echo &quot;$(date +%F_%T) EXISTE  $login&quot; &gt;&gt; &quot;$JOURNAL&quot;
+        ignores=$((ignores + 1)); continue
+    fi
+
+    mdp=$(openssl rand -base64 12)              # mot de passe provisoire aléatoire
+    useradd -m -s /bin/bash -c &quot;$nom&quot; -G &quot;$groupe,personnel&quot; &quot;$login&quot;
+    echo &quot;$login:$mdp&quot; | chpasswd
+    chage -d 0 -M 90 -W 7 &quot;$login&quot;              # changement imposé à la 1re connexion
+    echo &quot;$login ; $mdp&quot; &gt;&gt; /root/mdp_provisoires.txt
+    echo &quot;$(date +%F_%T) CRÉÉ    $login ($groupe)&quot; &gt;&gt; &quot;$JOURNAL&quot;
+    crees=$((crees + 1))
+done &lt; &quot;$FICHIER&quot;
+
+echo &quot;Bilan : $crees compte(s) créé(s), $ignores ignoré(s).&quot;
+</code></pre>
+<p class="spacer" aria-hidden="true"></p>
+<table>
+<thead>
+<tr>
+<th>Bloc</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>umask 077</code></td>
+<td>les fichiers créés (journal, mots de passe) ne sont lisibles que par root</td>
+</tr>
+<tr>
+<td><code>FICHIER=${1:?Usage...}</code></td>
+<td>exige un argument, sinon affiche le message et s'arrête</td>
+</tr>
+<tr>
+<td><code>[ -r &quot;$FICHIER&quot; ] || { ...; exit 2; }</code></td>
+<td>quitte avec le code 2 si le CSV est illisible</td>
+</tr>
+<tr>
+<td><code>[ &quot;$(id -u)&quot; -eq 0 ] || { ...; exit 3; }</code></td>
+<td>quitte avec le code 3 si on n'est pas root</td>
+</tr>
+<tr>
+<td><code>while IFS=';' read -r login nom groupe</code></td>
+<td>lit le CSV ligne par ligne, en découpant sur <code>;</code></td>
+</tr>
+<tr>
+<td><code>[[ -z &quot;$login&quot; || &quot;$login&quot; == #* ]] &amp;&amp; continue</code></td>
+<td>saute les lignes vides et les commentaires</td>
+</tr>
+<tr>
+<td><code>if id &quot;$login&quot; ...</code></td>
+<td>si le compte existe déjà, le journalise (<code>EXISTE</code>) et passe au suivant</td>
+</tr>
+<tr>
+<td><code>openssl rand -base64 12</code></td>
+<td>génère un mot de passe provisoire aléatoire</td>
+</tr>
+<tr>
+<td><code>useradd -m -s /bin/bash -c &quot;$nom&quot; -G &quot;$groupe,personnel&quot;</code></td>
+<td>crée le compte avec son dossier personnel et ses deux groupes secondaires</td>
+</tr>
+<tr>
+<td><code>chpasswd</code></td>
+<td>applique le mot de passe</td>
+</tr>
+<tr>
+<td><code>chage -d 0 -M 90 -W 7</code></td>
+<td>changement obligatoire à la 1re connexion, validité 90 jours, alerte 7 jours</td>
+</tr>
+<tr>
+<td><code>&gt;&gt; /root/mdp_provisoires.txt</code></td>
+<td>garde les mots de passe provisoires dans un fichier réservé à root</td>
+</tr>
+</tbody>
+</table>
+<p><b>3. Droits, syntaxe, exécution</b></p>
+<pre><code class="language-bash">sudo chmod 750 /usr/local/sbin/creer_comptes.sh
+</code></pre>
+<p>
+On donne  750 en permissions sur le script  en droit absolue au root , même le groupe propriétaire ne peut pas modifier le script , les autre n’ ont aucun  accès 
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<pre><code class="language-bash">sudo bash -n /usr/local/sbin/creer_comptes.sh &amp;&amp; echo &quot;syntaxe OK&quot;
+</code></pre>
+<p>
+<code>bash -n</code> vérifie la syntaxe sans exécuter le script , si la syntaxe est correcte on obtient syntaxe ok 
+</p>
+<figure class="page-image"><img src="images/asset-011.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<pre><code class="language-bash">sudo /usr/local/sbin/creer_comptes.sh ~/projet_tingis/agents.csv
+</code></pre>
+<p>
+Première exécution du script 
+</p>
+<figure class="page-image"><img src="images/asset-012.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p>
+Le bilan montre 6 comptes crée et 2 ignorés , probablement salma et elamrani 
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<pre><code class="language-bash">sudo /usr/local/sbin/creer_comptes.sh ~/projet_tingis/agents.csv   # 2e fois
+</code></pre>
+<figure class="page-image"><img src="images/asset-013.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p>
+Le bilan pour la deuxieme exécuttion montre 0  compte crée et 8 ignorés . donc , le scripts ne recrée pas un compte existant  
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<pre><code class="language-bash">sudo tail /var/log/creer_comptes.log
+</code></pre>
+<p>
+lister les logs générés par le script 
+</p>
+<figure class="page-image"><img src="images/asset-014.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p>
+première exécution: 
+</p>
+<p>les logs montrent effectivement EXISTE  pour salma et elamrani horodatés , et CRÉÉ pour les nouveaux comptes .</p>
+<p>Et pour la deuxieme exécution les logs montres EXISTE partout. preuve de non répétition.</p>
+<p class="spacer" aria-hidden="true"></p>
+<h3>Question 7.2</h3>
+<p>
+ Expliquez le rôle de <code>IFS=';' read -r</code>, de <code> [[ "$login" == \#*</code> , de <code>open ssl rand</code> et <code> umask 077  </code>? Appliquez ensuite les quotas de l’étape 5 à tous les employés.
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<p>
+<code>IFS=';' read -r</code>  : cette instruction dit au système de considérer ; comme séparateur pour savoir quelle partie de la ligne mettre dans la variable correspondante 
+</p>
+<p>
+<code> [[ "$login" == \#*</code>  vérifie si  la ligne commence par # 
+</p>
+<p>
+<code>open ssl rand</code>  génère des octets  aléatoires 
+</p>
+<p>
+ <code> umask 077 </code>  : umask par défaut pour les fichier crées par le script , pour permettre au root seul de les lire
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<p><b>Application des quota aux reste :</b></p>
+<p><b>Explication :</b> le script <code>creer_comptes.sh</code> crée les comptes mais ne fixe aucun quota. Or TT-05 demande 200/250 Mo pour chaque employé, alors que seuls <code>salma</code> et <code>elamrani</code> avaient été traités à l’étape 5. La boucle <code>for</code> applique donc la même limite aux six autres comptes créés par le script.</p>
+<p class="spacer" aria-hidden="true"></p>
+<pre><code class="language-bash">for employee in omar hamid rachid karim nadia yassine; do sudo quotatool -u $employee -bq 200M -l 250M /srv/data; done
+
+</code></pre>
+<figure class="page-image"><img src="images/asset-015.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-016.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<h3>Question 7.3</h3>
+<p>
+ Écrivez /usr/local/sbin/sauvegarde.sh : il archive /srv/data (ACL comprises) dans<br />/var/backups/agence sous un nom horodaté, affiche OK ou ÉCHEC, supprime les archives de plus de 7 jours et renvoie un code de retour exploitable.
+</p>
+<p>script :</p>
+<pre><code class="language-bash">#!/bin/bash
+# sauvegarde.sh - archive /srv/data (ACL comprises) avec rotation
+# Code de retour : 0 = sauvegarde réussie, 1 = échec
+
+SOURCE=/srv/data
+DEST=/var/backups/agence
+GARDER=7                                     # jours de conservation
+
+ARCHIVE=&quot;$DEST/data_$(date +%F_%H%M).tar.gz&quot;
+
+mkdir -p &quot;$DEST&quot; &amp;&amp; chmod 700 &quot;$DEST&quot;
+
+if tar --acls -czf &quot;$ARCHIVE&quot; -C &quot;$(dirname &quot;$SOURCE&quot;)&quot; &quot;$(basename &quot;$SOURCE&quot;)&quot; 2&gt;/dev/null; then
+    echo &quot;$(date +%F_%T) OK     $ARCHIVE ($(du -h &quot;$ARCHIVE&quot; | cut -f1))&quot;
+else
+    echo &quot;$(date +%F_%T) ÉCHEC  $ARCHIVE&quot; &gt;&amp;2
+    rm -f &quot;$ARCHIVE&quot;                         # supprime l'archive incomplète
+    exit 1
+fi
+
+# Rotation : supprime les archives de plus de $GARDER jours
+find &quot;$DEST&quot; -name 'data_*.tar.gz' -mtime +&quot;$GARDER&quot; -print -delete
+
+exit 0
+</code></pre>
+<p class="spacer" aria-hidden="true"></p>
+<p>dirname  “$SOURCE” = dossier parent  de source —&gt; /srv</p>
+<p>
+basename  “\$SOURCE” = dernier élement du chemin —> data 
+</p>
+<p>
+<code>--acl</code> inclu les ACL POSIX pour qu’il ne disparaîssent pas à la décompression 
+</p>
+<p>
+ <code>-print</code>  Afficher le chemin de l’archive supprimée
+</p>
+<p><br /> Si <code>tar</code> renvoie 0, l'archive est valide. S'il renvoie 1 ou 2 (fichier illisible, disque plein, droits insuffisants), on passe dans le <code>else</code>, qui affiche ÉCHEC et fait <code>exit 1</code>.<br /></p>
+<p>Le script doit appartenir à root et ne pas être modifiable par les autres : sudo chown root:root …, sudo chmod 755</p>
+<pre><code class="language-bash">sudo nano /usr/local/sbin/sauvegarde.sh
+sudo chown root:root /usr/local/sbin/sauvegarde.sh
+sudo chmod 755 /usr/local/sbin/sauvegarde.sh
+sudo /usr/local/sbin/sauvegarde.sh
+echo &quot;code de retour : $?&quot;
+ls -lh /var/backups/agence
+</code></pre>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-017.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p>Question 7.4</p>
+<p>
+ Testez la rotation et la restauration : créez une fausse archive ancienne (sudo touch -d<br />"10 days ago" /var/backups/agence/data\_2026-01-01\_0000.tar.gz), relancez le script et vérifiez sa<br />suppression. Restaurez ensuite la dernière archive dans /tmp/restauration (tar --acls -xzpf … -C<br />/tmp/restauration) et comparez getfacl sur compta avant et après<br /><br /><b>Explication :</b> une sauvegarde n’a de valeur que si on sait la restaurer. Ce test vérifie deux choses : la <b>rotation</b> (<code>touch -d "10 days ago"</code> fabrique un fichier daté de 10 jours, que <code>find -mtime +7</code> doit supprimer) et la <b>restauration</b> avec les ACL conservées (options <code>--acls</code> et <code>-p</code>). On restaure dans <code>/tmp/restauration</code> et non dans <code>/srv/data</code>, pour ne pas écraser les données en production.
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-018.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p>La fausse archive a bel et bien été supprimée des backups</p>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-019.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p>
+Les ACL sont exactement les même après la décompresssion 
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<p>
+Point de contrôle 
+</p>
+<table>
+<thead>
+<tr>
+<th>Vérification</th>
+<th>Commande</th>
+<th>Résultat attendu</th>
+<th>OK ?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Comptes du CSV</b></td>
+<td><code>getent group personnel</code></td>
+<td>les 8 employés listés</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Changement imposé</b></td>
+<td><code>sudo chage -l rachid</code></td>
+<td>password must be changed</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Script relançable</b></td>
+<td>2e exécution du script</td>
+<td>Bilan : 0 compte(s) créé(s)</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Sauvegarde</b></td>
+<td><code>sudo ls -lh /var/backups/agence</code></td>
+<td><code>data_AAAA-MM-JJ_HHMM.tar.gz</code></td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Rotation</b></td>
+<td>archive datée de 10 jours</td>
+<td>supprimée par le script</td>
+<td>OK</td>
+</tr>
+</tbody>
+</table>
+<figure class="page-image"><img src="images/asset-020.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p class="spacer" aria-hidden="true"></p>
+<h2>Étape 8. Planifier les tâches</h2>
+<p class="spacer" aria-hidden="true"></p>
+<aside class="callout callout-blue"><span class="callout-icon" aria-hidden="true">📌</span><div class="callout-body"><p><b>Demande de l’agence (TT-08) :</b> la sauvegarde doit se lancer toute seule chaque nuit, et une page d’état du serveur doit être mise à jour toutes les 5 minutes. Plus personne n’a à y penser : le serveur s’en charge.</p>
+</div></aside>
+<h3>Question 8.1 (guidée)</h3>
+<p>
+ Créez le script de page d’état du serveur, puis planifiez la sauvegarde chaque<br />nuit à 23 h 30 et la page d’état toutes les 5 minutes.
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<p>
+script : 
+</p>
+<pre><code class="language-bash">#!/bin/bash
+# etat_serveur.sh - page publiée sur http://suivi.tingis.internal/etat.html (étape 11)
+
+PAGE=/var/www/suivi/etat.html
+
+{
+  echo &quot;&lt;html&gt;&lt;head&gt;&lt;meta charset='utf-8'&gt;&lt;title&gt;État de srv1&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&quot;
+  echo &quot;&lt;h1&gt;État du serveur srv1&lt;/h1&gt;&quot;
+  echo &quot;&lt;p&gt;Mise à jour : $(date '+%d/%m/%Y %H:%M')&lt;/p&gt;&quot;
+  echo &quot;&lt;p&gt;Allumé depuis : $(uptime -p)&lt;/p&gt;&quot;
+  echo &quot;&lt;pre&gt;$(df -h /srv/data | tail -1)&lt;/pre&gt;&quot;
+  echo &quot;&lt;/body&gt;&lt;/html&gt;&quot;
+} &gt; &quot;$PAGE.tmp&quot; &amp;&amp; mv &quot;$PAGE.tmp&quot; &quot;$PAGE&quot;
+</code></pre>
+<p class="spacer" aria-hidden="true"></p>
+<pre><code class="language-bash">sudo mkdir -p /var/www/suivi
+sudo nano /usr/local/sbin/etat_serveur.sh
+sudo chmod 755 /usr/local/sbin/etat_serveur.sh
+sudo crontab -e
+</code></pre>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-021.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<pre><code class="language-bash">sudo crontab -l
+</code></pre>
+<p>pour lister les tâches</p>
+<p><b>Explication :</b> TT-08 demande deux tâches automatiques : la sauvegarde de <code>/srv/data</code> chaque nuit, sans intervention, et une page d’état toujours à jour, générée par <code>etat_serveur.sh</code> et servie par Apache à l’étape 11 (<code>suivi.tingis.internal</code>). C’est <code>cron</code> qui les lance. Chaque ligne du crontab commence par 5 champs : minute, heure, jour du mois, mois, jour de la semaine. <code>30 23 * * <em></code> signifie « tous les jours à 23 h 30 » et <code></em>/5 * * * *</code> « toutes les 5 minutes ». On utilise le crontab de root (<code>sudo crontab -e</code>) pour pouvoir lire tout <code>/srv/data</code> et écrire dans <code>/var/www/suivi</code>.</p>
+<p class="spacer" aria-hidden="true"></p>
+<h3>Question 8.2</h3>
+<p>
+ Pour tester sans attendre la nuit, ajoutez une ligne qui lance la sauvegarde à la minute<br />suivante, vérifiez le résultat, puis supprimez la ligne. Pourquoi etat\_serveur.sh écrit-il dans un fichier<br />.tmp avant de le renommer ?
+</p>
+<p>
+Ajout de la ligne 
+</p>
+<figure class="page-image"><img src="images/asset-022.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-023.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p>La config fonctionne et cron exécute bien notre script à la minute .</p>
+<p class="spacer" aria-hidden="true"></p>
+<p>
+ Pourquoi etat\_serveur.sh écrit-il dans un fichier<br />.tmp avant de le renommer ?
+</p>
+<p>Pour que la page ne soit <b>jamais publiée à moitié écrite</b>. C'est une écriture « atomique ».</p>
+<p><b><u>Le problème sans fichier temporaire</u></b></p>
+<p>Si le script écrivait directement dans <code>etat.html</code> (<code>} &gt; &quot;$PAGE&quot;</code>), le fichier serait d'abord <b>vidé</b>, puis rempli ligne par ligne. Pendant ce court instant, un visiteur qui ouvre <code><a href="http://suivi.tingis.internal/etat.html">http://suivi.tingis.internal/etat.html</a></code>  peut recevoir une page vide ou tronquée (par exemple sans la balise <code></body></code>). Si le script plante en cours de route, la page reste cassée jusqu'au prochain passage de cron, 5 minutes plus tard.</p>
+<p><b>La solution</b></p>
+<ol>
+<li>Le script écrit tout dans <code>etat.html.tmp</code>, que personne ne consulte.</li>
+<li>Le <code>&amp;&amp;</code> ne lance <code>mv</code> que si l'écriture a <b>réussi</b> ; en cas d'échec, l'ancienne page reste en place.</li>
+<li><code>mv &quot;$PAGE.tmp&quot; &quot;$PAGE&quot;</code> remplace l'ancienne page en une seule opération. Sur un même système de fichiers, ce renommage est <b>atomique</b> : un visiteur voit soit l'ancienne page complète, soit la nouvelle page complète, jamais un état intermédiaire.</li>
+</ol>
+<p><b>Pourquoi le </b><b><code>.tmp</code></b><b> est dans le même dossier</b></p>
+<p>Le renommage n'est atomique que sur le <b>même système de fichiers</b>. Avec <code>$PAGE.tmp</code>, le fichier est créé à côté de la page finale, donc dans <code>/var/www/suivi</code>. Un fichier temporaire placé dans <code>/tmp</code> (autre partition éventuelle) obligerait <code>mv</code> à copier, ce qui n'est plus atomique.</p>
+<p class="spacer" aria-hidden="true"></p>
+<h3>Question 8.3</h3>
+<p>
+ Avec at, programmez une sauvegarde exceptionnelle dans 3 minutes, puis une seconde<br />que vous annulez avant son exécution.<br /><br /><b>Explication :</b> <code>cron</code> sert aux tâches qui se répètent ; <code>at</code> sert à une tâche exécutée <b>une seule fois</b>, à une heure donnée (ici « dans 3 minutes »), par exemple une sauvegarde exceptionnelle avant une opération risquée. On place la tâche dans la file d’attente avec <code>at</code>, on liste les tâches en attente avec <code>atq</code> et on en annule une avec <code>atrm</code> suivie de son numéro. Le démon <code>atd</code> exécute les tâches à l’heure prévue.
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-024.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<figure class="page-image"><img src="images/asset-025.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<figure class="page-image"><img src="images/asset-026.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<h3>Question 8.4</h3>
+<p>
+ Seuls root et karim doivent pouvoir utiliser cron. Mettez en place /etc/cron.allow et<br />vérifiez le refus pour salma (sudo -u salma crontab -l).
+</p>
+<figure class="page-image"><img src="images/asset-027.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p>dans /etc/cron.allow on ajoute root et karim , les seuls autorisés à utiliser cron</p>
+<p><br />Résultat attendu : <code>no crontab for karim</code>. Ce message est normal : karim a le droit d'utiliser cron, mais n'a pas encore de tâche planifiée. Pour root, <code>sudo crontab -l</code> doit toujours afficher vos deux lignes de la Q8.1.<br /></p>
+<pre><code class="language-bash">sudo chmod 640 /etc/cron.allow
+</code></pre>
+<p>
+Mettre la permission pour permettre qu’au root de modifier le fichier 
+</p>
+<p class="spacer" aria-hidden="true"></p>
+<p>
+point de contrôle 
+</p>
+<table>
+<thead>
+<tr>
+<th>Vérification</th>
+<th>Commande</th>
+<th>Résultat attendu</th>
+<th>OK ?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Crontab de root</b></td>
+<td><code>sudo crontab -l</code></td>
+<td>2 lignes (23:30 et <code>*/5</code>)</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Exécution réelle</b></td>
+<td><code>journalctl -u cron -n 5</code></td>
+<td>lignes CMD avec <code>sauvegarde.sh</code></td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Page d'état</b></td>
+<td><code>ls -l /var/www/suivi/etat.html</code></td>
+<td>modifiée il y a moins de 5 min</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Tâche ponctuelle</b></td>
+<td><code>sudo atq</code></td>
+<td>tâche listée, puis exécutée</td>
+<td>OK</td>
+</tr>
+<tr>
+<td><b>Restriction</b></td>
+<td><code>sudo -u salma crontab -l</code></td>
+<td>not allowed to use this program</td>
+<td>OK</td>
+</tr>
+</tbody>
+</table>
+<figure class="page-image"><img src="images/asset-028.png" alt="Capture d’écran du projet Tingis Transport" loading="lazy" decoding="async"></figure>
+<p class="spacer" aria-hidden="true"></p>
+<p class="spacer" aria-hidden="true"></p>
+<p class="next-lot-link"><a href="lot-c.html">Continuer vers Lot C →</a></p></article></main><footer class="footer"></footer></body></html>
